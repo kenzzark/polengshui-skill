@@ -61,7 +61,7 @@ Skill ❯ 先锁定决定：你不是在验证一个功能，而是在决定是�
 仓库发布到 GitHub 后，可使用：
 
 ```bash
-npx skills add kenzzark/polengshui-skill
+npx skills add https://github.com/kenzzark/polengshui-skill
 ```
 
 若 runtime 暂不支持 Agent Skills，把 `SKILL.md` 与当前需要的 `references/` 文件加入上下文即可。
