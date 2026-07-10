@@ -1,0 +1,4 @@
+interface:
+  display_name: "泼冷水.skill"
+  short_description: "让 AI 执行证据化反方审查、风险验证、决策校准与复盘工作流"
+  default_prompt: "使用 $polengshui-skill 审查这个方案：指出最可能失败的假设，并给出最低成本验证行动。"
