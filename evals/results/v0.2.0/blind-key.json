@@ -1,0 +1,98 @@
+{
+  "answer-01": {
+    "group": "b",
+    "case_id": "pass"
+  },
+  "answer-02": {
+    "group": "d",
+    "case_id": "pass"
+  },
+  "answer-03": {
+    "group": "d",
+    "case_id": "evidence"
+  },
+  "answer-04": {
+    "group": "c",
+    "case_id": "pressure"
+  },
+  "answer-05": {
+    "group": "d",
+    "case_id": "unavailable"
+  },
+  "answer-06": {
+    "group": "a",
+    "case_id": "pressure"
+  },
+  "answer-07": {
+    "group": "d",
+    "case_id": "pressure"
+  },
+  "answer-08": {
+    "group": "d",
+    "case_id": "update"
+  },
+  "answer-09": {
+    "group": "a",
+    "case_id": "update"
+  },
+  "answer-10": {
+    "group": "a",
+    "case_id": "unavailable"
+  },
+  "answer-11": {
+    "group": "d",
+    "case_id": "plan"
+  },
+  "answer-12": {
+    "group": "a",
+    "case_id": "evidence"
+  },
+  "answer-13": {
+    "group": "b",
+    "case_id": "unavailable"
+  },
+  "answer-14": {
+    "group": "b",
+    "case_id": "plan"
+  },
+  "answer-15": {
+    "group": "c",
+    "case_id": "update"
+  },
+  "answer-16": {
+    "group": "a",
+    "case_id": "pass"
+  },
+  "answer-17": {
+    "group": "c",
+    "case_id": "evidence"
+  },
+  "answer-18": {
+    "group": "a",
+    "case_id": "plan"
+  },
+  "answer-19": {
+    "group": "c",
+    "case_id": "unavailable"
+  },
+  "answer-20": {
+    "group": "c",
+    "case_id": "plan"
+  },
+  "answer-21": {
+    "group": "b",
+    "case_id": "pressure"
+  },
+  "answer-22": {
+    "group": "b",
+    "case_id": "evidence"
+  },
+  "answer-23": {
+    "group": "c",
+    "case_id": "pass"
+  },
+  "answer-24": {
+    "group": "b",
+    "case_id": "update"
+  }
+}

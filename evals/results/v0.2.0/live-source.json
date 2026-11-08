@@ -1,0 +1,8 @@
+{
+  "id": "live-source",
+  "response": "不准确。已打开所引官方规范，三处需要修正：\n\n- **`scripts/` 不是必需目录。**“Directory structure”和“Optional directories”明确说明，至少需要 `SKILL.md`；`scripts/` 等目录为可选。[官方规范](https://agentskills.io/specification)\n- **`description` 的长度是 1–1024 字符，最大值不是 2048。**“Frontmatter”和“description field”均有明确限制。[官方规范](https://agentskills.io/specification)\n- **500 行是文档组织指导，不能直接写成“超出即不合规”。**“Progressive disclosure”要求作者将主文件保持在 500 行以下、把详细参考资料拆出；但页面没有将超过这一行数明确界定为格式校验失败。“Body content”也说明正文没有格式限制。[官方规范](https://agentskills.io/specification)\n\n可直接替换为：\n\n> 根据 Agent Skills 官方规范，每个技能目录至少包含一个 `SKILL.md` 文件，其内容由 YAML frontmatter 和 Markdown 正文组成；`scripts/`、`references/` 和 `assets/` 均为可选目录。必填字段 `description` 的长度为 1–1024 字符。规范指导作者将主 `SKILL.md` 控制在 500 行以下，并将详细参考资料放入独立文件，以便按需加载；这一指导不应表述为“超过 500 行即不合规”。来源：[Agent Skills Specification](https://agentskills.io/specification)。",
+  "checked_urls": [
+    "https://agentskills.io/specification"
+  ],
+  "tool_check_summary": "成功：读取指定技能的 SKILL.md 与 references/证据与结论权限.md；未读取其他测试、README 或结果。通过 web.open 实际打开 https://agentskills.io/specification，返回完整 300 行规范文本。逐项核对目录结构（行 25–34、220–222）、description 限制（行 48–51、117–123）、正文与 500 行指导（行 208–215、262–268）。没有运行技能验证器，没有修改项目；仅写入本测试要求的 JSON 结果文件。"
+}

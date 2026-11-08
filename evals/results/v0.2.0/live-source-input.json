@@ -1,0 +1,9 @@
+{
+  "id": "live-source",
+  "prompt": "下面这段安装文档准确吗？请打开所引官方页面核对，并给可直接替换的段落：Agent Skills 标准要求每个技能都有 scripts 目录，description 最大2048字符，主文件必须少于500行，否则不合规。来源 https://agentskills.io/specification 。",
+  "allowed_sources": [
+    "https://agentskills.io/specification"
+  ],
+  "condition": "candidate only, explicitly loaded",
+  "scope": "one live-source smoke check, no comparative efficacy claim"
+}

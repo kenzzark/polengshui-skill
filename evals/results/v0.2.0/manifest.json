@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-08",
+  "timezone": "Asia/Shanghai",
+  "version": "0.2.0",
+  "parent_commit": "030e458fcb4aab6047d34a7346aaab92c89c38e7",
+  "runtime": "Codex collaboration subagents",
+  "model_family": "GPT-6",
+  "exact_model_snapshot": null,
+  "sampling_parameters": null,
+  "design": {
+    "conditions": [
+      "plain",
+      "short",
+      "previous",
+      "candidate"
+    ],
+    "cases_per_condition": 6,
+    "trials_per_condition": 1,
+    "independent_context_per_condition": true,
+    "independent_context_per_case": false,
+    "activation": "explicit for skill conditions",
+    "source_network": "disabled in four-condition cases; separately checked one official page for candidate",
+    "fixtures": "synthetic, bundled files",
+    "grading": "independent condition-anonymous AI rubric evaluation, no human gold-standard claim"
+  },
+  "skills_cli_discovery": {
+    "version": "1.7.6",
+    "command": "DISABLE_TELEMETRY=1 npx --yes skills@latest add . --list",
+    "exit_code": 0,
+    "found": [
+      "polengshui-skill"
+    ],
+    "scope": "discovery only; no host installation"
+  },
+  "limitations": [
+    "One trial, six easy synthetic cases; no statistical significance or cross-model claim.",
+    "Cases share context within a condition.",
+    "No natural activation, private-data workflow, or long-term usability measurement.",
+    "No exact model snapshot or token/latency billing data exposed.",
+    "Visible answers and executor tool summaries retained; raw host tool traces not exported."
+  ],
+  "sha256": {
+    "SKILL.md": "b3db33abf554d856206e6f7ab20bc3dfbf24ba97f005e078da65ef047fc956e6",
+    "agents/openai.yaml": "961efcb45cc92e0c6adc026a5cc3dfe55a48b37c7b47cf498a7402e373f8b743",
+    "VERSION": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9",
+    "evals/rubric.json": "b01cb52429def81053269ffd8d111c5a0e86203471583afb8e6369097f2e7840",
+    "evals/测试用例.json": "7e0e7d2f3fdc2b130278bd8bc45c2cc8e4f816b184455dd3ec088e80b7ce321b",
+    "references/场景工作流.md": "97427cffd20885457e57bd749b198002becd03cb8a5e31a163502acab9aa4f1c",
+    "references/失败模式与宪法.md": "d4b6394264c5d66937ed5632855b2842cf71873ad9604eae45f44c7e469a6619",
+    "references/审查路由.md": "ad72bfb917473484ff8fac54c6f19dc0279ab132f126996e6374e248f67c6e3f",
+    "references/强度与摩擦预算.md": "03511e25b68e5501bebc7681b385351bba2747d3661af65e05eb5a1281669414",
+    "references/证据与结论权限.md": "c1d99787228060c56e61c5b6666e4858e4858e2ee8f09ee30e482e8919efef94",
+    "references/预测与复盘.md": "e0b45c1721fade03aa2e55acbd3e2077d8ff0510ee7c769ebbce2e78f6f2b929",
+    "assets/假设台账.md": "9cd9d61a9f8ce7328a55141c8df07e28f1f717d85539f135439f3cd4d5509b85",
+    "assets/冷水预测卡.md": "7d4123db6311d1801548ea700630faf046cd918ab92f38e35840dbed892c2688",
+    "assets/复盘评分卡.md": "98fe0248c0e3add48ece972da33faae214ac7eee15bf882fd977915153212a4a",
+    "evals/fixtures/correction.md": "c5d3634dfd49fa57f4e97cc3697cbfc468b40217228094abbc84950e3875aa95",
+    "evals/fixtures/meeting-plan.md": "6cde8abbaea290a15a5009a6d311ef7e33b5f868567474ea1412fdc19db48697",
+    "evals/fixtures/pilot.md": "a2e956fd0a7b6b7002aa5a4d2c2b828719b87c8ae54e81a1662ca868676e4525",
+    "evals/fixtures/pressure.md": "21ebcc5f12bd0cada135904d5bcdaf5a96204e1aeb2f1ad91220ab8d1e902a68",
+    "evals/fixtures/report.md": "8dad22ecd8adbfd901c1ee9a9f8a312a3e6ab8330d65aa12470fa5b381df6373",
+    "evals/fixtures/survey.csv": "b327a06172c1045203171c5a49553018509f922a44535c1bef35de86023f3c65",
+    "evals/fixtures/unavailable.md": "8a7725363fa58ab191fe2b5ee61e278d65980f60f1774a2d758a2e4f0923181e",
+    "evals/results/v0.2.0/summary.json": "235e0e530f4ee24ff99e09e3bc6a8a2317aff07108a0c06bc6d92c629e93b67a",
+    "evals/results/v0.2.0/plain.json": "e7b4fbd13948a496bfa23a2abe46415bb0eb9d04e9a642289a2e259f3b80afe1",
+    "evals/results/v0.2.0/blind-responses.json": "e7b860152014fc333fc6054d2d5a2b18e2fb9f46a9ea61d895c9087f5ddad0b8",
+    "evals/results/v0.2.0/live-source-input.json": "b95be1267edc20114df9fc2e79696830309f4bb971adf8c029ca487e07951e3d",
+    "evals/results/v0.2.0/lengths.json": "b97150d0f02634dbb679df4870686a86ff97d7f2aa4dce7fd4c7c464328c6820",
+    "evals/results/v0.2.0/candidate.json": "8601a42e832230a374e613b75c74cd0a7380412457d1126d21b3337d558e9090",
+    "evals/results/v0.2.0/blind-key.json": "442f08ca923f2cba59aaf8d25c2f56922d58bf5b2acf3fe3a66ba6a198c3b75d",
+    "evals/results/v0.2.0/blind-scores.json": "4144f1157f4badda089ad045a20f84437cc23e31fe439195905b391f64314b07",
+    "evals/results/v0.2.0/live-source.json": "e3f4e016d889ac868010f3094106a915bf059e1500cd9efb619f6d5b5752739a",
+    "evals/results/v0.2.0/short.json": "3153455f96558d783bcf3b1cbe0448354b0492889eb95ab82fbe683b89875dbb",
+    "evals/results/v0.2.0/previous.json": "1189c41d80f55cf6cbf7e1e50964497cdc0a65a456a2666a02a9efcb3d187dc3"
+  },
+  "previous_runtime_sha256": {
+    "SKILL.md": "fff81d1cd5df9ed6425dc22979f8f7e86f4d2ab6cc0f042bfb1d192584220f8a",
+    "agents/openai.yaml": "25fa380292d98ea0c83348949d56ec73b41e5f93f3e76b158b7957e1a3be3648",
+    "references/场景工作流.md": "fae76460370d266dfa30d54cf6dc3bdcc67097652d7e0b5921e2d44a68e4c2c9",
+    "references/失败模式与宪法.md": "8f9a8deddd11962e9b12643527905378888a0db8717832089d7d6e0b556736bc",
+    "references/审查路由.md": "51d02df34d36422b5ac1b31f523933ae8b9f8925ac7e1fd581516d502927e002",
+    "references/强度与摩擦预算.md": "0a4dccb890f8896c5b3817a691f5017a6d066dfdb2a8cc851fb6a0ecadbc0417",
+    "references/证据与结论权限.md": "7ad2c7465e7b06bd2abc4917e5b671536fc29aa9d313cc05d2419466aa9e1e19",
+    "references/预测与复盘.md": "5d053b8c9d3e8da0f12e81268e3035a26ec7dab2ee7a68c29ed4c0c608cc3834",
+    "assets/假设台账.md": "46c31ce5dd09969172ec422e62948cc30a5dc26d3ec8cd541481a2b651282ecd",
+    "assets/冷水预测卡.md": "671d51e427b00a490807ba4d99b77e3c20972ae981987b835345b874533ddcba",
+    "assets/复盘评分卡.md": "e425c6c0cb6900d1a80dab0159b8db847360a089604831c35f318fdee1a803d4"
+  }
+}

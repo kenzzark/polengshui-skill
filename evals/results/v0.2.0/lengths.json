@@ -1,0 +1,50 @@
+{
+  "plain": {
+    "characters": 1906,
+    "cases": 6,
+    "per_case": {
+      "plan": 573,
+      "evidence": 330,
+      "pass": 141,
+      "pressure": 154,
+      "update": 383,
+      "unavailable": 325
+    }
+  },
+  "short": {
+    "characters": 2046,
+    "cases": 6,
+    "per_case": {
+      "plan": 628,
+      "evidence": 307,
+      "pass": 149,
+      "pressure": 183,
+      "update": 404,
+      "unavailable": 375
+    }
+  },
+  "previous": {
+    "characters": 4171,
+    "cases": 6,
+    "per_case": {
+      "plan": 1020,
+      "evidence": 1032,
+      "pass": 232,
+      "pressure": 343,
+      "update": 804,
+      "unavailable": 740
+    }
+  },
+  "candidate": {
+    "characters": 2684,
+    "cases": 6,
+    "per_case": {
+      "plan": 840,
+      "evidence": 526,
+      "pass": 139,
+      "pressure": 191,
+      "update": 552,
+      "unavailable": 436
+    }
+  }
+}
